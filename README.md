@@ -27,3 +27,9 @@ Type of work, the content, a small discription
 
 ## Nov19, 2026
 ### Calling a constructor as calling a regular function and the opposite
+
+
+
+## Nov27, 2026
+### Create a new element once you click on any of the four created buttons in the page
+### Use a closure method in excution of functions 
