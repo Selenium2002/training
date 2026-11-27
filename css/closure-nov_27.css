@@ -1,0 +1,95 @@
+body {
+    background: #000;
+    color: #fff;
+    text-align: center;
+}
+
+.btns {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 5px;
+    button {
+        border: none;
+        outline: none;
+        padding: 10px 15px;
+        font-size: 1.2rem;
+        border-radius: 15px 0 15px 0;
+        transition: 1s;
+        /* box-shadow: rgb(209, 157, 157) rgb(211, 111, 111) rgb(68, 26, 26);    */
+        box-shadow: inset 5px 10px 8px #888;
+    }
+
+    button:hover {
+        cursor: pointer;
+        scale: 1.1;
+        background-color: #888;
+    }
+}
+
+#addElement {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 25px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+
+    #forDivs {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        div {
+            width: 100%;
+            background-color: rgb(30, 70, 155);
+            padding: 10px;
+            color: #caa9a9;
+            font-size: 1.3rem;
+        }
+    }
+
+    #forSpans {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 15px;
+
+        span {
+            background-color: antiquewhite;
+            color: #000;
+            padding: 5px;
+            border-radius: 15px 0 15px 0;
+        }
+    }
+
+    #forParas {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        
+
+        p {
+            background-color: rgb(201, 175, 142);
+            color: #560e68;
+            padding: 5px;
+            border-radius: 15px 0 15px 0;
+        }
+    }
+
+    #forBtns {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 15px;
+
+        button {
+            background-color: #0fe2bf;
+            outline: 2px solid #69aca0;
+            border: #fff 2px dashed;
+            box-shadow: inset 3px 8px 5px #01b193 #05584b;
+            border-radius: 10px;
+            padding: 10px;
+            font-size: 1rem;
+        }
+    }
+}
